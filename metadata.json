@@ -1,0 +1,6 @@
+{
+  "name": "ExamGen AI – Intelligent Question Bank & Exam Paper Generator",
+  "description": "Academic SaaS platform for CSE faculty, HODs, and examination administrators to analyze syllabi, generate Bloom-aligned questions, and build balanced exam papers with detailed answer keys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
